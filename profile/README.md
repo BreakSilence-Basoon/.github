@@ -10,12 +10,16 @@
 
 [빈타제 온라인 숍 ↗](https://vintage90.co.kr/)
 
-**[Vintage Market Graph](https://github.com/BreakSilence-Basoon/vintage-market-graph)** · [Apache 2.0](https://github.com/BreakSilence-Basoon/vintage-market-graph/blob/main/LICENSING.md)<br>
-국내 빈티지 숍의 판매 채널과 가격대를 비교하고 인스타그램 팔로워가 얼마나 겹치는지 분석합니다. [예제 실행하기](https://github.com/BreakSilence-Basoon/vintage-market-graph/blob/main/README.md#합성-자료로-시작하기)
+> ### [Vintage Market Graph](https://github.com/BreakSilence-Basoon/vintage-market-graph)
+>
+> 국내 빈티지 숍의 판매 채널과 가격대를 비교하고 인스타그램 팔로워가 얼마나 겹치는지 분석합니다.<br>
+> [예제 실행하기](https://github.com/BreakSilence-Basoon/vintage-market-graph/blob/main/README.md#합성-자료로-시작하기) · [Apache 2.0](https://github.com/BreakSilence-Basoon/vintage-market-graph/blob/main/LICENSING.md)
 
 ## MOW
 
 개발자 [Basoon](https://github.com/mow-coding)의 소프트웨어 프로젝트와 기술 실험을 모았습니다.
 
-**[vintad3e](https://github.com/BreakSilence-Basoon/vintad3e)** · [Elastic License 2.0](https://github.com/BreakSilence-Basoon/vintad3e/blob/main/LICENSE)<br>
-브랜드 **빈타제**의 이름을 딴 소상공인용 업무 도구입니다. [가상 자료로 실행하기](https://github.com/BreakSilence-Basoon/vintad3e/blob/main/docs/first-run.md)
+> ### [vintad3e](https://github.com/BreakSilence-Basoon/vintad3e)
+>
+> 브랜드 **빈타제**의 이름을 딴 소상공인용 업무 도구입니다.<br>
+> [가상 자료로 실행하기](https://github.com/BreakSilence-Basoon/vintad3e/blob/main/docs/first-run.md) · [Elastic License 2.0](https://github.com/BreakSilence-Basoon/vintad3e/blob/main/LICENSE)
