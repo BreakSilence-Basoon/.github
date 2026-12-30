@@ -13,5 +13,3 @@
 ## MOW
 
 개발자 [Basoon](https://github.com/mow-coding)의 소프트웨어 프로젝트와 기술 실험을 모았습니다.
-
-[vintad3e · 업무 도구](https://github.com/BreakSilence-Basoon/vintad3e)　·　[Vintage Market Graph · 시장 분석](https://github.com/BreakSilence-Basoon/vintage-market-graph)
